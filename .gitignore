@@ -7,7 +7,7 @@ __pycache+/
 
 myenv/
 
-.streamlit/
+.streamlit/config.toml
 
 
 dist/
