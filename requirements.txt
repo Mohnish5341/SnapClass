@@ -19,6 +19,7 @@ pillow
 
 librosa
 webrtcvad-wheels
-resemblyzer --no-deps
+# resemblyzer --no-deps
+resemblyzer
 torch
 --force-reinstall setuptools==80.10.2
