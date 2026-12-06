@@ -108,6 +108,8 @@ SnapClass/
 ├── app.py
 ├── README.md
 ├── requirements.txt
+├── SOLUTION_DESIGN.md
+├── sql_bkp.sql
 └── vercel.json
 ```
 
@@ -131,7 +133,7 @@ python --version
 
 ### Supabase Project
 
-You need a Supabase project with the following tables configured:
+Create a new project in [Supabase](https://supabase.com), open the **SQL Editor**, and run the SQL script in [`sql_bkp.sql`](./sql_bkp.sql) to create all required tables (`teachers`, `students`, `subjects`, `subject_students`, `attendance_logs`) and seed initial data before running the application:
 
 - `teachers` (`teacher_id`, `username`, `password`, `name`)
 - `students` (`student_id`, `name`, `face_embedding`, `voice_embedding`)
