@@ -97,7 +97,8 @@ SnapClass/
 │   │   └── chison.ttf
 │   ├── img/
 │   │   ├── app_logo.png
-│   │   └── logo.png
+│   │   ├── logo.png
+│   │   └── mylogo.png
 │   └── js/
 │       └── script.js
 ├── templates/
