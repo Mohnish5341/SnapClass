@@ -22,4 +22,5 @@ webrtcvad-wheels
 # resemblyzer --no-deps
 resemblyzer
 torch
---force-reinstall setuptools==80.10.2
+# --force-reinstall setuptools==80.10.2
+setuptools==80.10.2
