@@ -64,6 +64,7 @@ app.py (Entry Point & ?join-code Query Param)
 ```text
 SnapClass/
 ├── .streamlit/
+│   └── config.toml
 │   └── secrets.toml
 ├── myenv/
 ├── src/
@@ -201,7 +202,28 @@ http://localhost:8501
 ```
 
 ---
+## Deploy to Streamlit Community Cloud
 
+1. **Create the app on Streamlit Community Cloud:**
+   - Sign in at [share.streamlit.io](https://share.streamlit.io) with your GitHub account.
+   - Click **Create app**, select your repository (`Mohnish5341/SnapClass`), branch (`main`), and main file path (`app.py`).
+   - Optionally choose a custom `.streamlit.app` subdomain.
+
+2. **Configure Secrets & Python version:**
+   - Open **Advanced settings** before deploying (or go to **Settings → Secrets** after creation).
+   - Add your Supabase credentials in the **Secrets** box:
+
+     ```toml
+     NEXT_PUBLIC_SUPABASE_URL = "https://<your-project-ref>.supabase.co"
+     NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY = "<your-supabase-publishable-key>"
+     ```
+
+   - Select a compatible Python version if needed (Community Cloud defaults to Python 3.12).
+
+3. **Deploy and verify:**
+   - Click **Deploy!** and monitor the logs until the app starts.
+   - If a previous theme was cached in `localStorage` on your browser, test in an incognito window or clear site data for the deployed URL.
+---
 ## Using The Application
 
 ### Student Flow
