@@ -59,12 +59,20 @@ def student_dashboard():
         for i, sub_node in enumerate(subjects):
             sub = sub_node['subjects']
             sid = sub['subject_id']
+            sub_name = sub['name']
 
             stats = stats_map.get(sid, {"total": 0, "attended": 0})
-            def unenroll_button():
-                if st.button("Unenroll from this course", type='tertiary', width='stretch', icon=':material/delete_forever:'):
-                    unenroll_student_to_subject(student_id, sid)
-                    st.toast(f"Unenrolled from {sub['name']} succesfully!")
+
+            def unenroll_button(subject_id=sid, subject_name=sub_name):
+                if st.button(
+                    "Unenroll from this course",
+                    key=f"unenroll_{student_id}_{subject_id}",
+                    type='tertiary',
+                    width='stretch',
+                    icon=':material/delete_forever:'
+                ):
+                    unenroll_student_to_subject(student_id, subject_id)
+                    st.toast(f"Unenrolled from {subject_name} succesfully!")
                     st.rerun()
 
             with cols[i % 2]:
