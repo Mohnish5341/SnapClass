@@ -10,7 +10,7 @@
 
 ## Application Preview
 
-<video src="assets/SnapClass.mp4" controls width="720"></video>
+https://github.com/user-attachments/assets/5fc3f2f6-d202-49c1-b5f0-e1b75f22842a
 
 | Home | Login |
 | :---: | :---: |
