@@ -8,6 +8,27 @@
 
 ---
 
+## Application Preview
+
+<video src="assets/SnapClass.mp4" controls width="720"></video>
+
+| Home | Login |
+| :---: | :---: |
+| <img src="assets/Home.png" alt="Home Page" width="420" /> | <img src="assets/login.png" alt="Login Page" width="420" /> |
+
+| Student Login | Enroll Course |
+| :---: | :---: |
+| <img src="assets/StudentLogin.png" alt="Student Login Page" width="420" /> | <img src="assets/EnrollCourse.png" alt="Enroll Course Page" width="420" /> |
+
+| Teacher Register | Manage Course |
+| :---: | :---: |
+| <img src="assets/TeacherRegister.png" alt="Teacher Register Page" width="420" /> | <img src="assets/ManageCourse.png" alt="Manage Course Page" width="420" /> |
+
+| Take Attendance | Attendance Record |
+| :---: | :---: |
+| <img src="assets/TakeAttendance.png" alt="Take Attendance Page" width="420" /> | <img src="assets/AttendanceRecord.png" alt="Attendance Record Page" width="420" /> |
+---
+
 ## Overview
 
 This project implements **SnapClass**, an AI-powered attendance and course management platform for classrooms.
@@ -66,6 +87,16 @@ SnapClass/
 ├── .streamlit/
 │   └── config.toml
 │   └── secrets.toml
+├── assets/
+│   ├── AttendanceRecord.png
+│   ├── EnrollCourse.png
+│   ├── Home.png
+│   ├── login.png
+│   ├── ManageCourse.png
+│   ├── SnapClass.mp4
+│   ├── StudentLogin.png
+│   ├── TakeAttendance.png
+│   └── TeacherRegister.png
 ├── myenv/
 ├── src/
 │   ├── components/
