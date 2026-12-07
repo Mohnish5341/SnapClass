@@ -93,7 +93,7 @@ SnapClass/
 │   ├── Home.png
 │   ├── login.png
 │   ├── ManageCourse.png
-│   ├── SnapClass.mp4
+│   ├── Screen Recording.mp4
 │   ├── StudentLogin.png
 │   ├── TakeAttendance.png
 │   └── TeacherRegister.png
